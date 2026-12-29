@@ -1,0 +1,29 @@
+{
+  "default_id": "writer.profile_interview",
+  "cards": [
+    {
+      "id": "writer.profile_interview",
+      "name": "人物訪談筆法",
+      "category": "人物訪談（建議）",
+      "path": "writers/profile_interview.md",
+      "engine": "claude_cli",
+      "fallback_engine": "agy_cli"
+    },
+    {
+      "id": "writer.finance_news",
+      "name": "財經新聞筆法",
+      "category": "財經事件",
+      "path": "writers/finance_news.md",
+      "engine": "agy_cli",
+      "fallback_engine": "claude_cli"
+    },
+    {
+      "id": "writer.auto_news",
+      "name": "汽車新聞筆法",
+      "category": "汽車",
+      "path": "writers/auto_news.md",
+      "engine": "agy_cli",
+      "fallback_engine": "claude_cli"
+    }
+  ]
+}
